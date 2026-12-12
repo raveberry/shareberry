@@ -24,7 +24,7 @@ object Storage {
         val sharedPreferences = PreferenceManager.getDefaultSharedPreferences(context)
         val editor = sharedPreferences.edit()
 
-        // join all urls to a single ;-seperated string. ;s are not useful in urls anyway
+        // join all urls to a single ;-separated string. ;s are not useful in urls anyway
         editor.putString("urls", urls.joinToString(";"))
         editor.apply()
     }
